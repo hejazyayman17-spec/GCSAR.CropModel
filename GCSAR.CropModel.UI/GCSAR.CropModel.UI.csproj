@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>GCSAR.CropModel.UI</RootNamespace>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GCSAR.CropModel.Core\GCSAR.CropModel.Core.csproj" />
+    <ProjectReference Include="..\GCSAR.CropModel.Engine\GCSAR.CropModel.Engine.csproj" />
+    <!-- إعادة استخدام SampleData من Sandbox مؤقتًا (تربة/طقس/إدارة توضيحية) -
+         سيُستبدل هذا المرجع حين تُبنى نماذج إدخال حقيقية (تربة، استيراد اكسل) لاحقًا -->
+    <ProjectReference Include="..\GCSAR.CropModel.Sandbox\GCSAR.CropModel.Sandbox.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- استئناف حديث ومُحدَّث فعليًا لضوابط الرسوم البيانية الكلاسيكية (WinForms.DataVisualization
+         الأصلية من Microsoft مُجمَّدة كإصدار تجريبي منذ 2020 ولا تدعم .NET 8 - هذا البديل
+         المجتمعي (Kirsan، ترخيص MIT) مُحدَّث فعليًا ويدعم .NET 6+ رسميًا) -->
+    <PackageReference Include="WinForms.DataVisualization" Version="1.10.2" />
+  </ItemGroup>
+
+</Project>

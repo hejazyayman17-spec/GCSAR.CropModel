@@ -1,0 +1,19 @@
+# Visual Studio / build output
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.log
+build.log
+# Windows
+desktop.ini
+Thumbs.db
+# Backups
+*.bak
+*.orig
+# Local cultivar database (user data) - remove this line if you want to publish the seed DB
+gcsar_cultivars.db
+# Packages / exports
+*.zip
+*.nupkg

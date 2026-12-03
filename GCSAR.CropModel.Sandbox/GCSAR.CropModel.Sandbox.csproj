@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>GCSAR.CropModel.Sandbox</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GCSAR.CropModel.Core\GCSAR.CropModel.Core.csproj" />
+    <ProjectReference Include="..\GCSAR.CropModel.Engine\GCSAR.CropModel.Engine.csproj" />
+    <ProjectReference Include="..\GCSAR.CropModel.SensitivityAnalysis\GCSAR.CropModel.SensitivityAnalysis.csproj" />
+  </ItemGroup>
+
+</Project>

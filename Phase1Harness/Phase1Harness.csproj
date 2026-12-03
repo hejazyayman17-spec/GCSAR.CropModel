@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- يوضع هذا المجلد في جذر الحل بجانب مجلدات GCSAR.CropModel.* -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <LangVersion>latest</LangVersion>
+    <NoWarn>CS8618;CS8600;CS8602;CS8603;CS8604;CS1591;CS0168;CS0219</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../GCSAR.CropModel.Core/**/*.cs" Exclude="../GCSAR.CropModel.Core/obj/**;../GCSAR.CropModel.Core/bin/**" />
+    <Compile Include="../GCSAR.CropModel.Engine/**/*.cs" Exclude="../GCSAR.CropModel.Engine/obj/**;../GCSAR.CropModel.Engine/bin/**" />
+    <Compile Include="../GCSAR.CropModel.Sandbox/SampleData.cs" />
+    <Compile Include="*.cs" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.11" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="AsSafira_Weather_2024_2025.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="dbrows/*.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
